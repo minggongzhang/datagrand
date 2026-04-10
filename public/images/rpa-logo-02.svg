@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 53.66 52.15" style="enable-background:new 0 0 53.66 52.15;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:#0069FF;}
+	.st2{fill:#071635;}
+</style>
+<g>
+	
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-1862.8612" y1="4595.7168" x2="-1831.7125" y2="4595.7168" gradientTransform="matrix(-0.7071 0.7071 0.7071 0.7071 -4529.0562 -1910.0331)">
+		<stop  offset="0" style="stop-color:#0069FF;stop-opacity:0.3"/>
+		<stop  offset="1" style="stop-color:#0069FF;stop-opacity:0"/>
+	</linearGradient>
+	<path class="st0" d="M26.82,17.82c-8.56,0-15.6,6.94-15.6,15.6s6.94,15.6,15.6,15.6c8.56,0,15.6-6.94,15.6-15.6
+		S35.38,17.82,26.82,17.82z"/>
+	<g>
+		<circle class="st1" cx="19.61" cy="33.28" r="4"/>
+		<circle class="st1" cx="36.21" cy="33.28" r="4"/>
+		<rect y="27.28" class="st2" width="2.65" height="8"/>
+		<rect x="51" y="27.28" class="st2" width="2.65" height="8"/>
+		<path class="st2" d="M25.59,5.68v9.14h2.65V5.68c0.99-0.49,1.67-1.5,1.67-2.68c0-1.66-1.34-3-3-3s-3,1.34-3,3
+			C23.91,4.18,24.6,5.19,25.59,5.68z"/>
+		<path class="st2" d="M46.26,14.41H7.57H4.91v2.65v32.43v2.65h2.65h38.69h2.65v-2.65V17.07v-2.65H46.26z M46.26,49.49H7.57V17.07
+			h38.69V49.49z"/>
+	</g>
+</g>
+</svg>
